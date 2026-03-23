@@ -4,207 +4,73 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CityCare Hospital</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background: #f4f7fb;
-  line-height: 1.6;
-}
-
-/* Header */
-header {
-  background: #0077cc;
-  color: white;
-  display: flex;
-  justify-content: space-between;
-  padding: 15px 30px;
-  align-items: center;
-}
-
-nav a {
-  color: white;
-  margin-left: 15px;
-  text-decoration: none;
-}
-
-/* Hero Section */
-.hero {
-  background: url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3') no-repeat center/cover;
-  height: 400px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: white;
-}
-
-.hero h1 {
-  background: rgba(0,0,0,0.6);
-  padding: 15px;
-  font-size: 36px;
-}
-
-/* Sections */
-section {
-  padding: 40px;
-}
-
-.container {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.cards {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.card {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
-  flex: 1;
-  min-width: 250px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
-
-.card h3 {
-  color: #0077cc;
-}
-
-/* Form */
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-input, textarea {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
-
-button {
-  background: #0077cc;
-  color: white;
-  padding: 10px;
-  border: none;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #005fa3;
-}
-
-/* Footer */
-footer {
-  background: #222;
-  color: white;
-  text-align: center;
-  padding: 15px;
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-  <h2>CityCare Hospital</h2>
+<header id="navbar">
+  <h2>CityCare</h2>
   <nav>
-    <a href="#">Home</a>
+    <a href="#home">Home</a>
     <a href="#services">Services</a>
     <a href="#doctors">Doctors</a>
+    <a href="#appointment">Appointment</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<div class="hero">
-  <h1>Your Health, Our Priority</h1>
-</div>
+<!-- Hero Slider -->
+<section class="hero" id="home">
+  <div class="slide active">Quality Healthcare for Everyone</div>
+  <div class="slide">24/7 Emergency Services</div>
+  <div class="slide">Expert Doctors & Staff</div>
+</section>
 
+<!-- Services -->
 <section id="services">
-  <div class="container">
-    <h2>Our Services</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Emergency Care</h3>
-        <p>Available 24/7 with expert doctors.</p>
-      </div>
-      <div class="card">
-        <h3>Diagnostics</h3>
-        <p>Modern labs and imaging facilities.</p>
-      </div>
-      <div class="card">
-        <h3>Surgery</h3>
-        <p>Advanced operation theatres.</p>
-      </div>
-    </div>
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Emergency Care</div>
+    <div class="card">Diagnostics</div>
+    <div class="card">Surgery</div>
+    <div class="card">ICU Support</div>
   </div>
 </section>
 
+<!-- Doctors -->
 <section id="doctors">
-  <div class="container">
-    <h2>Our Doctors</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Dr. Sharma</h3>
-        <p>Cardiologist</p>
-      </div>
-      <div class="card">
-        <h3>Dr. Khan</h3>
-        <p>Neurologist</p>
-      </div>
-      <div class="card">
-        <h3>Dr. Roy</h3>
-        <p>Orthopedic</p>
-      </div>
-    </div>
+  <h2>Our Doctors</h2>
+  <div class="cards">
+    <div class="card">Dr. Sharma - Cardiologist</div>
+    <div class="card">Dr. Khan - Neurologist</div>
+    <div class="card">Dr. Roy - Orthopedic</div>
   </div>
 </section>
 
-<section>
-  <div class="container">
-    <h2>Book Appointment</h2>
-    <form id="form">
-      <input type="text" id="name" placeholder="Your Name" required>
-      <input type="email" id="email" placeholder="Email" required>
-      <input type="date" id="date" required>
-      <textarea id="msg" placeholder="Message"></textarea>
-      <button type="submit">Submit</button>
-    </form>
-    <p id="response"></p>
-  </div>
+<!-- Appointment -->
+<section id="appointment">
+  <h2>Book Appointment</h2>
+  <form id="form">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="date" id="date" required>
+    <button type="submit">Book Now</button>
+  </form>
+  <p id="msg"></p>
 </section>
 
+<!-- Contact -->
 <section id="contact">
-  <div class="container">
-    <h2>Contact Us</h2>
-    <p>Email: contact@citycare.com</p>
-    <p>Phone: +91 9876543210</p>
-  </div>
+  <h2>Contact</h2>
+  <p>Email: contact@citycare.com</p>
+  <p>Phone: +91 9876543210</p>
 </section>
 
 <footer>
   <p>© 2026 CityCare Hospital</p>
 </footer>
 
-<script>
-document.getElementById("form").addEventListener("submit", function(e) {
-  e.preventDefault();
-  
-  let name = document.getElementById("name").value;
-  document.getElementById("response").innerText =
-    "Thank you " + name + "! Your appointment request has been submitted.";
-});
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
